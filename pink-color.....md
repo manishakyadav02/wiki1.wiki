@@ -1,0 +1,1 @@
+Pink is a pale red color, which takes its name from the flower of the same name. According to surveys in Europe and the United States, pink is the color most often associated with charm, politeness, sensitivity, tenderness, sweetness, childhood, femininity, and the romantic.
